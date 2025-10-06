@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NAAM BADHAO — Beyond Advertisements | Digital Growth Agency</title>
+  <meta name="description"
+    content="NAAM BADHAO turns offline businesses into online brands. Ads, social, websites, branding, SEO, analytics — your end-to-end growth partner." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="icon" href="assets/favicon.png">
+  <meta property="og:title" content="NAAM BADHAO — Beyond Advertisements">
+  <meta property="og:description"
+    content="Your online growth partner: Ads, SMM, Website & App, Branding, SEO, Analytics." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta name="theme-color" content="#0b1b3b" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "NAAM BADHAO",
+    "url": "https://example.com",
+    "logo": "assets/logo.jpg",
+    "slogan": "Beyond Advertisements"
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="NAAM BADHAO Home">
+        <img src="assets/logo.jpg" alt="NAAM BADHAO logo" width="40" height="40" />
+        <span>NAAM BADHAO</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu"
+          aria-label="Toggle navigation">☰</button>
+        <ul id="navMenu">
+          <li><a href="#services" data-nav>Services</a></li>
+          <li><a href="#process" data-nav>Process</a></li>
+          <li><a href="#work" data-nav>Work</a></li>
+          <li><a href="#pricing" data-nav>Pricing</a></li>
+          <li><a href="#faq" data-nav>FAQ</a></li>
+          <li><a href="#contact" data-nav>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions" id="headerActions">
+        <button id="themeToggle" class="btn btn-secondary small" aria-label="Toggle dark and light theme">🌗</button>
+        <a class="btn btn-primary header-cta" href="#contact" id="ctaPrimary">Get free growth plan</a>
+        <!-- Sign-in actions injected by JS -->
+        <div id="authActions" class="auth-actions">
+          <button class="btn btn-ghost" id="btnSignIn">Sign in</button>
+          <button class="btn" id="btnSignUp">Sign up</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero section--xl reveal" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <canvas id="grain"></canvas>
+      </div>
+      <div class="container grid-2">
+        <div class="hero-copy">
+          <p class="kicker">Beyond Advertisements</p>
+          <h1 id="hero-title" class="fade-in-up">We take <span class="underline">offline businesses</span><br> <em>fully
+              online</em> — and make them grow.</h1>
+          <p class="subhead fade-in-up">
+            Naam Badhao is your all-in-one growth partner — managing social media, running ad campaigns,
+            building websites, boosting SEO, designing creatives, and scaling your business across every digital
+            platform.
+            We don’t just promote brands — we create online empires.
+          </p>
+          <div class="hero-cta fade-in-up">
+            <a class="btn btn-primary magnetic" href="#contact">Get a free roadmap</a>
+            <a class="btn btn-ghost" href="#work">See case studies</a>
+          </div>
+          <ul class="trust-badges fade-in-up" role="list">
+            <li>⏱ Launch in 4–6 weeks</li>
+            <li>⚡ 90+ Lighthouse scores</li>
+            <li>📈 Performance-first, CRO-ready</li>
+          </ul>
+        </div>
+
+        <div class="hero-media fade-in-up parallax">
+          <div class="browser-mock">
+            <div class="dots"></div>
+            <div class="mock-content">
+              <img src="assets/logo.jpg" alt="Add image here (hero image)" />
+              <p>NAAM BADHAO — your online growth partner</p>
+              <div class="kpis">
+                <div><strong class="count" data-target="142">0</strong>% lead lift</div>
+                <div><strong class="count" data-target="38">0</strong>% lower CAC</div>
+                <div><strong class="count" data-target="1.8">0</strong>s LCP</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator bounce" aria-hidden="true">↓ Scroll</div>
+    </section>
+
+    <!-- MARQUEE LOGOS -->
+    <section class="logos section--sm reveal" aria-label="Featured on popular pages">
+      <div class="container">
+        <div class="marquee">
+          <span>Instagram Promotions</span>
+          <span>Google Ads</span>
+          <span>Meta Ads</span>
+          <span>YouTube</span>
+          <span>SEO</span>
+          <span>Influencer Collabs</span>
+          <span>LinkedIn</span>
+          <span>Programmatic</span>
+        </div>
+      </div>
+    </section>
+    <!-- service -->
+    <!-- SERVICES -->
+    <section id="services" class="section--xl services-modern">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="kicker">What We Do</p>
+          <h2 class="section-title">Everything your brand needs to grow online.</h2>
+          <p class="subhead">From social media to sales funnels — Naam Badhao handles it all. We don’t just manage ads,
+            we build brands that sell.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <article class="service-card reveal hover-raise">
+            <div class="service-image">
+              <img src="assets/service1.png" alt="Performance Marketing - Google Ads & Meta Campaigns" />
+            </div>
+            <div class="service-content">
+              <h3>Performance Marketing</h3>
+              <p>We plan and execute ad campaigns that convert — across Google, Meta, and YouTube. Every click,
+                optimized for ROI.</p>
+              <ul>
+                <li>Google, Meta & YouTube Ads</li>
+                <li>Campaign Strategy & Funnel Design</li>
+                <li>Ad Creatives + Conversion Tracking</li>
+              </ul>
+              <a href="#contact" class="btn btn-secondary small">Plan My Campaign</a>
+            </div>
+          </article>
+
+          <!-- Service Card 2 -->
+          <article class="service-card reveal hover-raise">
+            <div class="service-image">
+              <img src="assets/service2.png" alt="Social Media Management - Instagram, YouTube, Facebook" />
+            </div>
+            <div class="service-content">
+              <h3>Social Media Management</h3>
+              <p>We manage, grow, and humanize your online presence with engaging reels, stories, and posts that make
+                people stop scrolling.</p>
+              <ul>
+                <li>Instagram, YouTube, LinkedIn, Facebook</li>
+                <li>Reel strategy, storytelling & design</li>
+                <li>Community growth & brand voice</li>
+              </ul>
+              <a href="#contact" class="btn btn-secondary small">Grow My Socials</a>
+            </div>
+          </article>
+
+          <!-- Service Card 3 -->
+          <article class="service-card reveal hover-raise">
+            <div class="service-image">
+              <img src="assets/service3.png" alt="Website & App Development - Naam Badhao" />
+            </div>
+            <div class="service-content">
+              <h3>Website & App Development</h3>
+              <p>Lightning-fast, SEO-optimized websites and apps that look great and sell better — built with
+                performance and design precision.</p>
+              <ul>
+                <li>Next.js, React, Node.js builds</li>
+                <li>Responsive, CRO-ready layouts</li>
+                <li>Analytics + SEO integration</li>
+              </ul>
+              <a href="#contact" class="btn btn-secondary small">Build My Site</a>
+            </div>
+          </article>
+
+          <!-- Service Card 4 -->
+          <article class="service-card reveal hover-raise">
+            <div class="service-image">
+              <img src="assets/service4.png" alt="Branding and Identity Design - Naam Badhao" />
+            </div>
+            <div class="service-content">
+              <h3>Branding & Design</h3>
+              <p>We create bold, timeless brand identities that speak for you — across digital, print, and social media.
+              </p>
+              <ul>
+                <li>Logo, brand kit & tone of voice</li>
+                <li>Ad creatives & social templates</li>
+                <li>Packaging & collaterals</li>
+              </ul>
+              <a href="#contact" class="btn btn-secondary small">Design My Brand</a>
+            </div>
+          </article>
+
+          <!-- Service Card 5 -->
+          <article class="service-card reveal hover-raise">
+            <div class="service-image">
+              <img src="assets/service5.png" alt="SEO and Organic Growth Dashboard" />
+            </div>
+            <div class="service-content">
+              <h3>SEO & Organic Growth</h3>
+              <p>Rank higher, reach wider. We handle keyword strategy, technical SEO, and local search optimization to
+                make you discoverable.</p>
+              <ul>
+                <li>SEO Audit & Keyword Research</li>
+                <li>On-page & Off-page Optimization</li>
+                <li>Google Business & Local SEO</li>
+              </ul>
+              <a href="#contact" class="btn btn-secondary small">Boost My Rankings</a>
+            </div>
+          </article>
+
+          <!-- Service Card 6 -->
+          <article class="service-card reveal hover-raise">
+            <div class="service-image">
+              <img src="assets/service6.png" alt="Analytics Dashboard Insights" />
+            </div>
+            <div class="service-content">
+              <h3>Analytics & Insights</h3>
+              <p>Get clear, actionable data on what works. From ad tracking to conversion reporting — we make growth
+                measurable.</p>
+              <ul>
+                <li>GA4, Meta, and custom dashboards</li>
+                <li>ROI tracking & reports</li>
+                <li>Weekly performance insights</li>
+              </ul>
+              <a href="#contact" class="btn btn-secondary small">Track My Results</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PROCESS -->
+    <section id="process" class="section--xl process-modern" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="kicker">Our Proven Formula</p>
+          <h2 id="process-title" class="section-title">Your 4-Step Digital Growth Roadmap</h2>
+          <p class="subhead">From audit to amplification — this is how we turn businesses into brands everyone
+            remembers.</p>
+        </div>
+
+        <ol class="timeline-modern">
+          <li class="reveal hover-raise">
+            <div class="step-icon">🔍</div>
+            <h3>Audit & Strategy</h3>
+            <p>We deep-dive into your brand, audience, and competitors — crafting a data-driven strategy that hits where
+              it matters.</p>
+          </li>
+
+          <li class="reveal hover-raise">
+            <div class="step-icon">🛠️</div>
+            <h3>Build & Create</h3>
+            <p>From content and creatives to websites and campaigns — we design assets built to convert, not just look
+              good.</p>
+          </li>
+
+          <li class="reveal hover-raise">
+            <div class="step-icon">🚀</div>
+            <h3>Launch & Optimize</h3>
+            <p>We launch across Meta, Google, and YouTube — tracking every click, refining every step, maximizing every
+              rupee.</p>
+          </li>
+
+          <li class="reveal hover-raise">
+            <div class="step-icon">📈</div>
+            <h3>Grow & Scale</h3>
+            <p>Double down on what works. We expand your reach, run CRO sprints, and scale your business like a pro
+              brand.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- RESULTS / METRICS -->
+    <section class="metrics section--lg" aria-label="Results">
+      <div class="container">
+        <h2 class="section-title reveal">Our Journey in Numbers</h2>
+        <p class="section-kicker reveal">Real growth. Real impact.</p>
+
+        <div class="metrics-grid">
+          <div class="metric reveal hover-raise">
+            <span class="metric-icon">🚀</span>
+            <span class="count" data-target="20">0</span>+ brands scaled across India
+          </div>
+
+          <div class="metric reveal hover-raise">
+            <span class="metric-icon">💰</span>
+            <span class="count" data-target="50">0</span>L+ performance budget optimized
+          </div>
+
+          <div class="metric reveal hover-raise">
+            <span class="metric-icon">⚡</span>
+            <span class="count" data-target="90">0</span>+ website performance scores
+          </div>
+
+          <div class="metric reveal hover-raise">
+            <span class="metric-icon">⏱</span>
+            <span class="count" data-target="6">0</span> week average launch time
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR SUCCESS STORIES -->
+    <section id="work" class="section--xl work-modern" aria-labelledby="work-title">
+      <div class="container">
+        <h2 id="work-title" class="section-title reveal">Our Success Stories</h2>
+        <p class="section-kicker reveal">Real brands. Real results.</p>
+
+        <div class="work-grid">
+          <!-- Card 1 -->
+          <a href="#" class="work-card reveal hover-zoom" aria-label="Retail Brand Growth">
+            <div class="work-thumb">
+              <img src="assets/work1.png" alt="Retail Brand Marketing Case Study">
+              <div class="work-overlay">
+                <p>🛍️ Retail Brand</p>
+                <h3>2.3x Ad ROI in Just 45 Days</h3>
+                <span>→ View Case Study</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Card 2 -->
+          <a href="#" class="work-card reveal hover-zoom" aria-label="B2B Lead Gen Campaign">
+            <div class="work-thumb">
+              <img src="assets/work2.png" alt="B2B Lead Generation Campaign">
+              <div class="work-overlay">
+                <p>💼 B2B SaaS Startup</p>
+                <h3>+89% More Qualified Leads</h3>
+                <span>→ View Case Study</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Card 3 -->
+          <a href="#" class="work-card reveal hover-zoom" aria-label="Local Business Growth">
+            <div class="work-thumb">
+              <img src="assets/work3.png" alt="Local Business Online Growth">
+              <div class="work-overlay">
+                <p>📍 Local Business</p>
+                <h3>142% Growth in Leads</h3>
+                <span>→ View Case Study</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PRICING -->
+    <section id="pricing" class="section--lg" aria-labelledby="pricing-title">
+      <div class="container">
+        <h2 id="pricing-title" class="section-title reveal">Simple, honest pricing</h2>
+        <p class="section-kicker reveal">Perfect for every stage — from launch to growth.</p>
+
+        <div class="pricing">
+          <!-- Starter -->
+          <article class="price-card reveal hover-raise">
+            <h3>Starter</h3>
+            <p class="price">₹15K – ₹35K</p>
+            <p>Ideal for new creators, startups, or small businesses looking to go digital.</p>
+            <img src="assets/price1.png" alt="Starter Package Image"
+              style="width:100%; border-radius:8px; margin:0.5rem 0;">
+            <ul>
+              <li>Basic website (up to 3 pages)</li>
+              <li>Social media setup (Instagram + Facebook)</li>
+              <li>Ad campaign setup (Meta/Google)</li>
+              <li>1 month of support</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary">Start Now</a>
+          </article>
+
+          <!-- Growth -->
+          <article class="price-card reveal hover-raise">
+            <h3>Growth</h3>
+            <p class="price">₹35K – ₹50K</p>
+            <p>For growing brands ready to scale their online presence and revenue.</p>
+            <img src="assets/price2.png" alt="Growth Package Image"
+              style="width:100%; border-radius:8px; margin:0.5rem 0;">
+            <ul>
+              <li>Custom 5–7 page website + branding</li>
+              <li>Social media management (2 platforms)</li>
+              <li>SEO & lead campaign integration</li>
+              <li>Monthly insights & strategy call</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Request Plan</a>
+          </article>
+
+          <!-- Scale -->
+          <article class="price-card reveal hover-raise">
+            <h3>Pro+</h3>
+            <p class="price">₹60K – ₹1.2L</p>
+            <p>For established businesses seeking complete digital domination.</p>
+            <img src="assets/price3.png" alt="Pro Package Image"
+              style="width:100%; border-radius:8px; margin:0.5rem 0;">
+            <ul>
+              <li>Website + App (custom UI/UX)</li>
+              <li>Performance ads + influencer marketing</li>
+              <li>Advanced analytics & reports</li>
+              <li>Dedicated growth manager</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary">Book Free Demo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FAQ -->
+    <section id="faq" class="section--lg section-alt" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title" class="section-title reveal">Frequently Asked Questions</h2>
+        <p class="section-subhead reveal">Got questions? We’ve got straight answers — no agency jargon.</p>
+
+        <div class="faq-grid">
+          <details class="faq-item reveal">
+            <summary><i class="fa-solid fa-rocket"></i> How soon can we launch?</summary>
+            <p><strong>Most projects go live within 3–5 weeks.</strong> We move fast — from strategy to launch. Need it
+              earlier? We offer express builds too 🚀.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary><i class="fa-solid fa-pen-nib"></i> Do you provide content and creatives?</summary>
+            <p>Absolutely. Our creative team handles <strong>copywriting, graphics, reels, and ad creatives</strong> —
+              so your brand looks stunning everywhere online.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary><i class="fa-solid fa-handshake"></i> What does onboarding look like?</summary>
+            <p>We start with a quick strategy call → build your assets → go live → and then scale. <br>We’ll guide you
+              every step of the way — no tech stress.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary><i class="fa-solid fa-chart-line"></i> How do you report results?</summary>
+            <p>We provide <strong>weekly performance dashboards</strong> with transparent metrics from Google, Meta, and
+              SEO analytics. No vanity metrics — only growth.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary><i class="fa-solid fa-globe"></i> Can you help if we already have a website?</summary>
+            <p>Yes! We can <strong>optimize your current site</strong>, run ads, redesign key sections, or migrate it
+              completely to a modern, high-performing stack.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section--xl contact-modern" aria-labelledby="contact-title">
+      <div class="container contact-container">
+
+        <div class="contact-intro">
+          <h2 id="contact-title" class="section-title reveal">Let’s build your online empire 🚀</h2>
+          <p class="subhead reveal">
+            Tell us about your business — and we’ll send you a personalized growth roadmap.
+            Whether you’re launching or scaling, we’ve got your back.
+          </p>
+
+          <ul class="contact-points reveal">
+            <li><i class="fa-solid fa-location-dot"></i> India (Remote-first)</li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:naambadhao@gmail.com">naambadhao@gmail.com</a></li>
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+919999999999">+91 99999 99999</a></li>
+          </ul>
+
+          <div class="socials reveal" aria-label="Social links">
+            <a href="https://www.instagram.com/naam.badhao?igsh=MXNtZ3h0cHZvbTlwbQ==" aria-label="Instagram"
+              target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/company/naam-badhao/?viewAsMember=true" aria-label="LinkedIn"
+              target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.youtube.com/@NaamBadhao" aria-label="YouTube" target="_blank"><i
+                class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <label>Full name
+              <input type="text" name="name" required placeholder="John Doe">
+            </label>
+            <label>Email
+              <input type="email" name="email" required placeholder="you@business.com">
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>Company / Brand
+              <input type="text" name="company" placeholder="Your brand name">
+            </label>
+            <label>Budget
+              <select name="budget">
+                <option value="">Select Budget</option>
+                <option value="under-25k">Under ₹25K</option>
+                <option value="25-50k">₹25K–₹50K</option>
+                <option value="50-100k">₹50K–₹1L</option>
+                <option value="custom">Custom</option>
+              </select>
+            </label>
+          </div>
+
+          <fieldset class="form-grid">
+            <legend>What services are you looking for?</legend>
+            <label><input type="checkbox" name="services" value="ads"> Digital Ads</label>
+            <label><input type="checkbox" name="services" value="social"> Social Media Management</label>
+            <label><input type="checkbox" name="services" value="branding"> Branding & Design</label>
+            <label><input type="checkbox" name="services" value="website"> Website Development</label>
+            <label><input type="checkbox" name="services" value="seo"> SEO & Organic Growth</label>
+            <label><input type="checkbox" name="services" value="analytics"> Analytics & Reporting</label>
+          </fieldset>
+
+          <label>Tell us your goals
+            <textarea name="message" rows="4"
+              placeholder="What are you aiming to achieve? (ex: grow my Instagram, generate leads...)"></textarea>
+          </label>
+
+          <div class="contact-actions">
+            <button type="submit" class="btn btn-primary magnetic">Get My Free Proposal</button>
+            <button type="button" id="saveDraft" class="btn btn-ghost">Save Draft</button>
+          </div>
+
+          <p class="form-success" hidden>
+            ✅ Thanks! Our team will reach out within 24 hours with your growth roadmap.
+          </p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SIGNUP / SIGNIN MODAL -->
+  <div id="authModal" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <div class="modal-body">
+        <h3 id="modalTitle">Sign in to NammBadhao</h3>
+        <form id="authForm">
+          <div class="form-row">
+            <label>Full name <input type="text" id="authName" placeholder="Your full name"></label>
+            <label>Email <input type="email" id="authEmail" placeholder="you@company.com" required></label>
+          </div>
+          <label>Password <input type="password" id="authPassword" placeholder="Choose a password" required></label>
+          <label class="small"><input type="checkbox" id="authRoleToggle"> I am a Creator (leave unchecked for
+            Brand/Agency)</label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="authSubmit">Sign in</button>
+            <button type="button" class="btn btn-ghost" id="authToggleMode">Switch to Sign up</button>
+          </div>
+        </form>
+        <div class="auth-helpers"><small>Or continue with Google (placeholder)</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo small" href="#top">
+          <img src="assets/logo.jpg" alt="NAAM BADHAO logo" width="28" height="28" />
+          <span>NAAM BADHAO</span>
+        </a>
+        <p>We’re your online growth partner — ads, social, websites, branding, SEO, and analytics. Let’s turn browsers
+          into buyers.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:naambadhao@gmail.com">naambadhao@gmail.com</a></li>
+          <li><a href="tel:+919999999999">+91 9999999999</a></li>
+          <li><a href="#contact">Get proposal →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container tiny print">
+      <p>© <span id="year"></span> NAAM BADHAO. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- EMAILJS -->
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script> (function () { if (window.emailjs) try { emailjs.init("NHkpCDG8lyefJdTzT"); } catch (e) { } })(); </script>
+
+  <!-- MAIN JS -->
+  <script defer src="app.js"></script>
+</body>
+
+</html>
